@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "/G09R4AVJoSahyM0GKULpv39d3MURty1Jl09Nkq7UVU+IGk/IKJygFdd3Xpfwv1IfTnajWn0WZht+D8Sjus1fg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\imaxi\\source\\repos\\lab02\\lab02\\lab02.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\imaxi\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.22\\microsoft.windowsdesktop.app.ref.6.0.22.nupkg.sha512",
+    "C:\\Users\\imaxi\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.22\\microsoft.netcore.app.ref.6.0.22.nupkg.sha512",
+    "C:\\Users\\imaxi\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.22\\microsoft.aspnetcore.app.ref.6.0.22.nupkg.sha512",
+    "C:\\Users\\imaxi\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.22\\microsoft.netcore.app.host.win-x64.6.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
